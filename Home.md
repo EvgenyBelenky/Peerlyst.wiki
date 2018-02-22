@@ -1,4 +1,7 @@
-### Welcome to the Peerlyst wiki!
+### **Welcome to the Peerlyst wiki!**
+
+***
+
 <p>Here I have gathered numerous Information Security Resource Articles from the website: <a href="http://www.Peerlyst.com" rel="nofollow">www.Peerlyst.com</a>. They are frequently updated. As the site adds more Resources I will add them below.</p>
 <p><strong>NEW</strong></p>
 <ul>
